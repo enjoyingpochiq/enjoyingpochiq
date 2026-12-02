@@ -16,6 +16,7 @@ Pentester en EY. Audito aplicaciones web e infraestructuras, y en **[alexherv.co
 
 ### Repos
 
+- [`nmap-llm-assistant`](https://github.com/enjoyingpochiq/nmap-llm-assistant): mi TFG (nota 9,8). Asistente que lanza escaneos de Nmap a partir de instrucciones en lenguaje natural, con un LLM en local que también interpreta los resultados.
 - [`pentesting`](https://github.com/enjoyingpochiq/pentesting): apuntes, write-ups y preparación de certificaciones.
 - [`DNSEnumerator`](https://github.com/enjoyingpochiq/DNSEnumerator): herramienta en Python para enumerar servidores DNS.
 
