@@ -10,6 +10,7 @@ Pentester en EY. Audito aplicaciones web e infraestructuras, y en **[alexherv.co
 
 ### Últimas publicaciones
 
+- [noPac (sAMAccountName spoofing): de usuario del dominio a Domain Admin](https://alexherv.com/blog/nopac/)
 - [Forest (HackTheBox): de AS-REP Roasting a DCSync](https://alexherv.com/writeups/forest/)
 - [BSCP - SQL Injection: explicación y resolución de todos los laboratorios](https://alexherv.com/blog/bscp-sqli/)
 - [Footprinting: el arte de mapear la superficie de ataque](https://alexherv.com/blog/footprinting/)
